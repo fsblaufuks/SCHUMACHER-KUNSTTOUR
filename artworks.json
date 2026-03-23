@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Beispiel Landschaft 1",
+    "image": "images/6erStrasseninsta.jpg",
+    "category": "landschaft",
+    "description": "Öl auf Leinwand, 100x80cm, 2024"
+  },
+  {
+    "title": "Beispiel Porträt 1",
+    "image": "images/Garden.jpg",
+    "category": "portrait",
+    "description": "Acryl auf Leinwand, 60x80cm, 2024"
+  },
+  {
+    "title": "Beispiel Abstrakt 1",
+    "image": "images/KüchenCollage.jpg",
+    "category": "abstrakt",
+    "description": "Mixed Media, 120x100cm, 2023"
+  },
+  {
+    "title": "Beispiel Stillleben 1",
+    "image": "images/Park,Collage.jpg",
+    "category": "stillleben",
+    "description": "Öl auf Holz, 50x60cm, 2024"
+  },
+  {
+    "title": "Beispiel Urban 1",
+    "image": "images/Lavendelfelder.jpg",
+    "category": "urban",
+    "description": "Acryl auf Leinwand, 100x70cm, 2023"
+  },
+  {
+    "title": "Beispiel Natur 1",
+    "image": "images/The-Pond.jpg",
+    "category": "natur",
+    "description": "Aquarell, 40x50cm, 2024"
+  },
+  {
+    "title": "Beispiel Landschaft 2",
+    "image": "images/Straßinsta1.jpg",
+    "category": "landschaft",
+    "description": "Öl auf Leinwand, 90x70cm, 2023"
+  },
+  {
+    "title": "Beispiel Abstrakt 2",
+    "image": "images/Straßinsta3.jpg",
+    "category": "abstrakt",
+    "description": "Acryl auf Leinwand, 100x100cm, 2024"
+  },
+  {
+    "title": "Beispiel Porträt 2",
+    "image": "images/Straßinsta5.jpg",
+    "category": "portrait",
+    "description": "Kohle und Kreide, 70x50cm, 2023"
+  }
+]

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kunstportfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Ihr Name</a>
+            <ul class="nav-menu">
+                <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                <li><a href="#ueber" class="nav-link">Über mich</a></li>
+                <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Willkommen in meiner Galerie</h1>
+            <p class="hero-subtitle">Zeitgenössische Malerei | Traditionelle Techniken</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galerie" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Meine Werke</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="alle">Alle</button>
+                <button class="filter-btn" data-filter="landschaft">Landschaften</button>
+                <button class="filter-btn" data-filter="portrait">Porträts</button>
+                <button class="filter-btn" data-filter="abstrakt">Abstrakt</button>
+                <button class="filter-btn" data-filter="stillleben">Stillleben</button>
+                <button class="filter-btn" data-filter="urban">Urban</button>
+                <button class="filter-btn" data-filter="natur">Natur</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Images will be loaded here from artworks.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="ueber" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Über mich</h2>
+                    <p>Seit über [X] Jahren widme ich mich der Malerei und erkunde die Grenzen zwischen Tradition und zeitgenössischer Kunst. Meine Werke entstehen in meinem Atelier in [Stadt], wo ich mit verschiedenen Techniken und Materialien experimentiere.</p>
+                    <p>Meine künstlerische Reise begann [Jahr] und hat mich durch verschiedene Phasen geführt – von klassischer Ölmalerei bis hin zu experimentellen Mixed-Media-Arbeiten. Jedes Werk erzählt eine Geschichte, eingefangen in Farbe und Form.</p>
+                    <p>Meine Arbeiten wurden in verschiedenen Ausstellungen gezeigt und befinden sich in privaten Sammlungen im In- und Ausland.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/about.jpg" alt="Künstler im Atelier">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontakt" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Kontakt</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Lassen Sie uns in Kontakt treten</h3>
+                    <p>Ich freue mich über Anfragen zu Ausstellungen, Kommissionen oder einfach einem Gespräch über Kunst.</p>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> ihre.email@example.com</p>
+                        <p><strong>Telefon:</strong> +49 123 456789</p>
+                        <p><strong>Atelier:</strong> Musterstraße 123, 12345 Stadt</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Ihr Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Ihre E-Mail" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Ihre Nachricht" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Nachricht senden</button>
+                    <p class="form-note">Hinweis: Dieses Formular sendet derzeit keine E-Mails. Bitte passen Sie es an Ihren E-Mail-Service an (z.B. Formspree, EmailJS).</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Ihr Name. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <span class="lightbox-prev">&#10094;</span>
+        <span class="lightbox-next">&#10095;</span>
+        <img class="lightbox-image" id="lightboxImage" src="" alt="">
+        <div class="lightbox-caption">
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxDescription"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
